@@ -32,22 +32,186 @@
   "problem": false
  },
  "00056925": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00056844": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00056890": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00056895": {
-  "status": "planned",
+  "status": "departed",
+  "problem": false
+ },
+ "00056948": {
+  "status": "departed",
+  "problem": false
+ },
+ "00056949": {
+  "status": "departed",
+  "problem": false
+ },
+ "00056963": {
+  "status": "departed",
+  "problem": false
+ },
+ "00056960": {
+  "status": "departed",
+  "problem": false
+ },
+ "00056962": {
+  "status": "loading",
   "problem": false
  },
  "00056914": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00056967": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00056965": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00056966": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00056968": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00056993": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00057004": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00057005": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00056970": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00056986": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00056975": {
+  "status": "planned",
+  "problem": false
+ },
+ "00057007": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056953": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056989": {
+  "status": "planned",
+  "problem": false
+ },
+ "00057000": {
+  "status": "planned",
+  "problem": false
+ },
+ "00057011": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056992": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056988": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056951": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056954": {
+  "status": "loading",
+  "problem": false
+ },
+ "00056942": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056952": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056982": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056976": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056984": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056980": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056985": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056983": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056995": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056994": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056999": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056991": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056998": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056987": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056990": {
+  "status": "planned",
+  "problem": false
+ },
+ "00057009": {
+  "status": "planned",
+  "problem": false
+ },
+ "00056996": {
   "status": "planned",
   "problem": false
  }
