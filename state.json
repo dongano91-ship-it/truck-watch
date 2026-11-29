@@ -64,59 +64,59 @@
   "problem": false
  },
  "00056962": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00056914": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00056967": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00056965": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00056966": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00056968": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00056993": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00057004": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00057005": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00056970": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00056986": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00056975": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00057007": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00056953": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00056989": {
@@ -187,6 +187,10 @@
   "status": "planned",
   "problem": false
  },
+ "Москва день в день|54": {
+  "status": "planned",
+  "problem": false
+ },
  "00056999": {
   "status": "planned",
   "problem": false
@@ -204,6 +208,10 @@
   "problem": false
  },
  "00056990": {
+  "status": "planned",
+  "problem": false
+ },
+ "Воронеж|60": {
   "status": "planned",
   "problem": false
  },
