@@ -1,253 +1,41 @@
 {
- "00056989": {
-  "status": "departed",
-  "problem": false
- },
- "00057000": {
-  "status": "departed",
-  "problem": false
- },
- "00057011": {
-  "status": "departed",
-  "problem": false
- },
- "00056992": {
-  "status": "departed",
-  "problem": false
- },
- "00056988": {
-  "status": "departed",
-  "problem": false
- },
- "00056951": {
-  "status": "departed",
-  "problem": false
- },
- "00056954": {
-  "status": "departed",
-  "problem": false
- },
- "00056952": {
-  "status": "departed",
-  "problem": false
- },
- "00056982": {
-  "status": "departed",
-  "problem": false
- },
- "00056976": {
-  "status": "departed",
-  "problem": true
- },
- "00056984": {
-  "status": "departed",
-  "problem": false
- },
- "00056980": {
-  "status": "departed",
-  "problem": false
- },
- "00056985": {
-  "status": "departed",
-  "problem": false
- },
- "00056983": {
-  "status": "departed",
-  "problem": false
- },
- "00056995": {
-  "status": "departed",
-  "problem": false
- },
- "00056994": {
-  "status": "departed",
-  "problem": false
- },
- "00056999": {
-  "status": "departed",
-  "problem": false
- },
- "00056991": {
-  "status": "departed",
-  "problem": false
- },
- "00056998": {
-  "status": "departed",
-  "problem": true
- },
- "00057016": {
-  "status": "departed",
-  "problem": false
- },
- "00057057": {
-  "status": "departed",
-  "problem": true
- },
- "00057009": {
-  "status": "departed",
-  "problem": false
- },
- "00056996": {
-  "status": "departed",
-  "problem": false
- },
- "00056987": {
-  "status": "departed",
-  "problem": false
- },
- "00056990": {
-  "status": "departed",
-  "problem": false
- },
- "00056942": {
-  "status": "departed",
-  "problem": false
- },
- "00057061": {
-  "status": "departed",
-  "problem": false
- },
- "00057094": {
-  "status": "departed",
-  "problem": false
- },
- "00057097": {
-  "status": "departed",
-  "problem": false
- },
- "00057085": {
-  "status": "departed",
-  "problem": false
- },
- "00057086": {
-  "status": "departed",
-  "problem": false
- },
- "00057098": {
-  "status": "departed",
-  "problem": false
- },
- "00057091": {
-  "status": "departed",
-  "problem": false
- },
- "00057093": {
-  "status": "departed",
-  "problem": false
- },
- "00057111": {
-  "status": "departed",
-  "problem": false
- },
- "00057113": {
-  "status": "departed",
-  "problem": false
- },
- "00057116": {
-  "status": "departed",
-  "problem": false
- },
- "00057115": {
-  "status": "departed",
-  "problem": false
- },
- "00057099": {
-  "status": "departed",
-  "problem": false
- },
- "00057103": {
-  "status": "departed",
-  "problem": false
- },
- "00057101": {
-  "status": "departed",
-  "problem": false
- },
- "00057102": {
-  "status": "loading",
-  "problem": false
- },
- "00057105": {
-  "status": "loading",
-  "problem": false
- },
- "00057104": {
-  "status": "loading",
-  "problem": false
- },
- "00057107": {
-  "status": "loading",
-  "problem": false
- },
- "00057128": {
-  "status": "arrived",
-  "problem": false
- },
- "00057125": {
-  "status": "arrived",
-  "problem": false
- },
- "00057149": {
-  "status": "arrived",
-  "problem": false
- },
- "00057151": {
-  "status": "arrived",
-  "problem": false
- },
- "00057152": {
-  "status": "arrived",
-  "problem": false
- },
- "00057154": {
-  "status": "planned",
-  "problem": false
- },
- "00057121": {
-  "status": "planned",
-  "problem": false
- },
- "00057144": {
-  "status": "planned",
-  "problem": false
- },
- "00057018": {
-  "status": "arrived",
-  "problem": true
- },
  "00053841": {
   "status": "loading",
   "problem": true
  },
  "00057120": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00057155": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00057133": {
-  "status": "planned",
-  "problem": false
- },
- "00057157": {
-  "status": "planned",
+  "status": "departed",
   "problem": true
  },
+ "00057157": {
+  "status": "departed",
+  "problem": false
+ },
  "00056821": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00057123": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00057126": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00057129": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00057199": {
   "status": "planned",
   "problem": false
  },
@@ -267,19 +55,23 @@
   "status": "planned",
   "problem": false
  },
- "Воронеж|74": {
+ "00057165": {
   "status": "planned",
   "problem": false
  },
- "Москва день в день|75": {
+ "Москва день в день|20": {
   "status": "planned",
   "problem": false
  },
- "Питер|76": {
+ "00057164": {
   "status": "planned",
   "problem": false
  },
  "00057130": {
+  "status": "planned",
+  "problem": false
+ },
+ "00057189": {
   "status": "planned",
   "problem": false
  }
