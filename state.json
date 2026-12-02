@@ -1,93 +1,85 @@
 {
- "00057218": {
-  "status": "loading",
-  "problem": false
- },
- "00057274": {
+ "00057497": {
   "status": "departed",
   "problem": false
  },
- "00057296": {
+ "00057530": {
   "status": "departed",
   "problem": false
  },
- "00057334": {
+ "00057523": {
   "status": "departed",
   "problem": false
  },
- "00057338": {
+ "00057536": {
   "status": "departed",
   "problem": false
  },
- "00057271": {
-  "status": "loading",
-  "problem": false
- },
- "00057339": {
-  "status": "departed",
-  "problem": true
- },
- "00057340": {
-  "status": "departed",
-  "problem": true
- },
- "00057273": {
+ "00057501": {
   "status": "departed",
   "problem": false
  },
  "00057381": {
-  "status": "arrived",
+  "status": "departed",
+  "problem": false
+ },
+ "00057507": {
+  "status": "departed",
+  "problem": false
+ },
+ "00057449": {
+  "status": "loading",
   "problem": true
  },
- "00057301": {
+ "00057506": {
   "status": "loading",
   "problem": false
  },
- "00057323": {
-  "status": "loading",
-  "problem": false
- },
- "00057299": {
-  "status": "loading",
-  "problem": false
- },
- "00057305": {
+ "00057519": {
   "status": "arrived",
   "problem": false
  },
- "00057302": {
+ "00057505": {
   "status": "arrived",
   "problem": false
  },
- "00057393": {
+ "00057518": {
   "status": "arrived",
   "problem": false
  },
- "00057306": {
+ "00057517": {
   "status": "arrived",
   "problem": false
  },
- "Москва день в день|22": {
+ "00057503": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00057502": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00057560": {
+  "status": "arrived",
+  "problem": false
+ },
+ "Москва день в день|20": {
   "status": "planned",
   "problem": false
  },
- "00057309": {
+ "00057504": {
   "status": "planned",
   "problem": false
  },
- "00057307": {
+ "00057554": {
   "status": "planned",
   "problem": false
  },
- "00057371": {
+ "Москва день в день|23": {
   "status": "planned",
   "problem": false
  },
- "00057314": {
-  "status": "planned",
-  "problem": false
- },
- "00057310": {
+ "00057557": {
   "status": "planned",
   "problem": false
  }
