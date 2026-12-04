@@ -52,50 +52,114 @@
   "problem": false
  },
  "00057756": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00057987": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00057989": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00057994": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00058002": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00057995": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00057999": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00058001": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00057998": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00058000": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00058023": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00058022": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058028": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058029": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058031": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058025": {
+  "status": "loading",
+  "problem": false
+ },
+ "00058034": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058026": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058024": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058003": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058007": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058006": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058008": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058004": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058010": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058005": {
+  "status": "planned",
+  "problem": false
+ },
+ "Москва день в день|45": {
+  "status": "planned",
+  "problem": false
+ },
+ "Воронеж|46": {
   "status": "planned",
   "problem": false
  },
