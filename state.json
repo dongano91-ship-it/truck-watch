@@ -28,58 +28,214 @@
   "problem": false
  },
  "00058397": {
-  "status": "loading",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00058432": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00058434": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00058493": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00058440": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00058416": {
-  "status": "loading",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00058417": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00058442": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00058418": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00058485": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00058437": {
-  "status": "planned",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00058438": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00058439": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00058466": {
+  "status": "departed",
+  "problem": true
+ },
+ "00058522": {
+  "status": "loading",
+  "problem": true
+ },
+ "00058540": {
+  "status": "departed",
+  "problem": true
+ },
+ "00058541": {
+  "status": "loading",
+  "problem": true
+ },
+ "00058542": {
+  "status": "departed",
+  "problem": true
+ },
+ "00058547": {
+  "status": "departed",
+  "problem": true
+ },
+ "00058548": {
+  "status": "arrived",
+  "problem": true
+ },
+ "00058557": {
+  "status": "loading",
+  "problem": true
+ },
+ "00058549": {
+  "status": "departed",
+  "problem": false
+ },
+ "00058560": {
+  "status": "arrived",
+  "problem": true
+ },
+ "00058527": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058545": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058546": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058470": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058550": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058553": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058582": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058584": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00058588": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058591": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058594": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058563": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058567": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058578": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058595": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058597": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058598": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058574": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058599": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058579": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058564": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058581": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058583": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058585": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058589": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058593": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058587": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058592": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058577": {
+  "status": "planned",
+  "problem": false
+ },
+ "00058590": {
   "status": "planned",
   "problem": false
  }
