@@ -15,19 +15,155 @@
   "status": "departed",
   "problem": false
  },
- "00059067": {
-  "status": "arrived",
-  "problem": false
- },
  "00059015": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
- "Москва день в день|10": {
-  "status": "planned",
+ "00059101": {
+  "status": "departed",
+  "problem": false
+ },
+ "00059067": {
+  "status": "departed",
   "problem": false
  },
  "укевыа|11": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059138": {
+  "status": "departed",
+  "problem": false
+ },
+ "00059139": {
+  "status": "departed",
+  "problem": false
+ },
+ "00059136": {
+  "status": "departed",
+  "problem": false
+ },
+ "00059141": {
+  "status": "departed",
+  "problem": false
+ },
+ "00059142": {
+  "status": "departed",
+  "problem": false
+ },
+ "00059143": {
+  "status": "departed",
+  "problem": false
+ },
+ "00059155": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00059179": {
+  "status": "loading",
+  "problem": false
+ },
+ "00059159": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00059171": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00059183": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00059161": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059165": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059130": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059129": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059173": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059177": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059145": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059168": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059164": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059166": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059163": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059176": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059162": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059167": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059174": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059169": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059170": {
+  "status": "planned",
+  "problem": false
+ },
+ "Москва день в день|41": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059175": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059181": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059182": {
+  "status": "planned",
+  "problem": false
+ },
+ "00059180": {
+  "status": "planned",
+  "problem": false
+ },
+ "Питер|46": {
   "status": "planned",
   "problem": false
  }
