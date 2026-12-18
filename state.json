@@ -64,55 +64,55 @@
   "problem": false
  },
  "00059977": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060034": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060036": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060037": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060038": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060046": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060041": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00060039": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060043": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060055": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060057": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060059": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060056": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00059998": {
@@ -166,5 +166,9 @@
  "Питер|47": {
   "status": "planned",
   "problem": false
+ },
+ "00060031": {
+  "status": "planned",
+  "problem": true
  }
 }
