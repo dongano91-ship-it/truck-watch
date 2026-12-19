@@ -44,15 +44,123 @@
   "problem": false
  },
  "00060071": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060068": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060031": {
-  "status": "planned",
+  "status": "loading",
   "problem": true
+ },
+ "00060125": {
+  "status": "loading",
+  "problem": false
+ },
+ "00060123": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00060126": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00060140": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060132": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060134": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060131": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060155": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060130": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060156": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060135": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060157": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060139": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060143": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060138": {
+  "status": "loading",
+  "problem": false
+ },
+ "00060119": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060150": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060137": {
+  "status": "loading",
+  "problem": false
+ },
+ "00060072": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060121": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060141": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060144": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060147": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060146": {
+  "status": "planned",
+  "problem": false
+ },
+ "Москва день в день|44": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060142": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060145": {
+  "status": "planned",
+  "problem": false
  }
 }
