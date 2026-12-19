@@ -84,27 +84,27 @@
   "problem": false
  },
  "00060046": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060041": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060039": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060043": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060055": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060057": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060059": {
