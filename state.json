@@ -52,55 +52,55 @@
   "problem": false
  },
  "00060031": {
-  "status": "loading",
+  "status": "departed",
   "problem": true
  },
  "00060125": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060123": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060126": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060140": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00060132": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060134": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00060131": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060155": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060130": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060156": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060135": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060157": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060139": {
