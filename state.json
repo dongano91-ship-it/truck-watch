@@ -56,7 +56,7 @@
   "problem": false
  },
  "00060171": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060215": {
@@ -68,71 +68,71 @@
   "problem": false
  },
  "00060224": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060220": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060226": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060217": {
-  "status": "planned",
-  "problem": false
+  "status": "loading",
+  "problem": true
  },
  "00060228": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00060227": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00060222": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00060223": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00060232": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060236": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00060233": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060234": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060249": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060250": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060251": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060240": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060242": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060243": {
@@ -148,10 +148,6 @@
   "problem": false
  },
  "00060241": {
-  "status": "planned",
-  "problem": false
- },
- "00060168": {
   "status": "planned",
   "problem": false
  },
@@ -179,15 +175,15 @@
   "status": "planned",
   "problem": false
  },
- "Москва день в день|51": {
+ "Москва день в день|50": {
   "status": "planned",
   "problem": false
  },
- "Екатеринбург|52": {
+ "Екатеринбург|51": {
   "status": "planned",
   "problem": false
  },
- "Воронеж|53": {
+ "Воронеж|52": {
   "status": "planned",
   "problem": false
  }
