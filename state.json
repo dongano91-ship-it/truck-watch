@@ -24,42 +24,82 @@
   "problem": false
  },
  "00060072": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060121": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060141": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060144": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060147": {
-  "status": "arrived",
+  "status": "departed",
   "problem": true
  },
  "00060146": {
-  "status": "arrived",
-  "problem": false
- },
- "Москва день в день|16": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00060142": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060145": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060171": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060215": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060214": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060224": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060220": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060226": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060217": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060227": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060228": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060222": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060223": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060232": {
   "status": "planned",
   "problem": false
  }
