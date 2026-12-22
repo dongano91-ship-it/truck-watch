@@ -92,7 +92,7 @@
   "problem": false
  },
  "00060460": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060470": {
@@ -100,47 +100,47 @@
   "problem": false
  },
  "00060477": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060478": {
-  "status": "arrived",
-  "problem": true
+  "status": "departed",
+  "problem": false
  },
  "00060480": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060482": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060485": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060458": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060484": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060459": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060487": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060506": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060489": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060507": {
@@ -152,19 +152,19 @@
   "problem": false
  },
  "00060498": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060508": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060510": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060509": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060425": {
@@ -192,7 +192,7 @@
   "problem": true
  },
  "00060471": {
-  "status": "loading",
+  "status": "planned",
   "problem": false
  },
  "00060502": {
@@ -201,7 +201,7 @@
  },
  "00060512": {
   "status": "planned",
-  "problem": false
+  "problem": true
  },
  "00060503": {
   "status": "planned",
@@ -228,6 +228,10 @@
   "problem": false
  },
  "00060493": {
+  "status": "planned",
+  "problem": false
+ },
+ "Москва день в день|64": {
   "status": "planned",
   "problem": false
  },
