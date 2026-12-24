@@ -152,91 +152,91 @@
   "problem": false
  },
  "00060620": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060629": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060630": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060632": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060634": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060667": {
-  "status": "arrived",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060671": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00060633": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00060672": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00060644": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00060673": {
-  "status": "planned",
+  "status": "departed",
   "problem": false
  },
  "00060676": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060635": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060559": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060598": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060654": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060603": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060636": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060656": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060659": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060588": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060648": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060640": {
