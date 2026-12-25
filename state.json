@@ -132,39 +132,39 @@
   "problem": false
  },
  "00060792": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060794": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060801": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060803": {
-  "status": "arrived",
-  "problem": true
+  "status": "departed",
+  "problem": false
  },
  "00060805": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060809": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060807": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060825": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060827": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060829": {
@@ -172,15 +172,15 @@
   "problem": false
  },
  "00060818": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00060832": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060810": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060708": {
@@ -192,8 +192,8 @@
   "problem": false
  },
  "00060795": {
-  "status": "loading",
-  "problem": false
+  "status": "planned",
+  "problem": true
  },
  "00060828": {
   "status": "planned",
@@ -229,10 +229,10 @@
  },
  "00060802": {
   "status": "planned",
-  "problem": true
+  "problem": false
  },
  "00060815": {
-  "status": "loading",
+  "status": "planned",
   "problem": false
  },
  "00060822": {
