@@ -36,52 +36,52 @@
   "problem": false
  },
  "00060802": {
-  "status": "loading",
+  "status": "departed",
   "problem": true
  },
  "00060815": {
-  "status": "arrived",
+  "status": "departed",
   "problem": true
  },
  "00060822": {
-  "status": "loading",
+  "status": "departed",
   "problem": true
  },
  "00060806": {
-  "status": "arrived",
+  "status": "departed",
   "problem": true
  },
  "00060831": {
-  "status": "arrived",
+  "status": "departed",
   "problem": true
  },
  "00060821": {
-  "status": "loading",
+  "status": "departed",
   "problem": true
  },
  "00060835": {
-  "status": "arrived",
+  "status": "departed",
   "problem": true
  },
  "00060798": {
-  "status": "arrived",
+  "status": "departed",
   "problem": true
  },
  "00060875": {
-  "status": "arrived",
+  "status": "departed",
   "problem": true
  },
  "00060833": {
-  "status": "planned",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060869": {
-  "status": "planned",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060886": {
-  "status": "planned",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060708": {
   "status": "planned",
@@ -92,6 +92,54 @@
   "problem": false
  },
  "00060881": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060932": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060934": {
+  "status": "loading",
+  "problem": false
+ },
+ "00060935": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060937": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060949": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060938": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060936": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060956": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060957": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060954": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060945": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060950": {
   "status": "planned",
   "problem": false
  }
