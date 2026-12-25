@@ -83,56 +83,52 @@
   "status": "departed",
   "problem": true
  },
- "00060708": {
-  "status": "planned",
-  "problem": false
- },
- "00060713": {
-  "status": "planned",
-  "problem": false
- },
  "00060881": {
-  "status": "planned",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060932": {
-  "status": "planned",
-  "problem": false
+  "status": "departed",
+  "problem": true
  },
  "00060934": {
+  "status": "departed",
+  "problem": true
+ },
+ "00060935": {
+  "status": "departed",
+  "problem": true
+ },
+ "00060949": {
+  "status": "departed",
+  "problem": true
+ },
+ "00060938": {
+  "status": "loading",
+  "problem": true
+ },
+ "00060963": {
+  "status": "loading",
+  "problem": true
+ },
+ "00060937": {
   "status": "loading",
   "problem": false
  },
- "00060935": {
-  "status": "planned",
-  "problem": false
- },
- "00060937": {
-  "status": "planned",
-  "problem": false
- },
- "00060949": {
-  "status": "planned",
-  "problem": false
- },
- "00060938": {
-  "status": "planned",
-  "problem": false
- },
  "00060936": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060956": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060957": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060954": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00060945": {
@@ -140,6 +136,50 @@
   "problem": false
  },
  "00060950": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00060713": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060708": {
+  "status": "loading",
+  "problem": true
+ },
+ "00060951": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060962": {
+  "status": "loading",
+  "problem": false
+ },
+ "00060960": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060961": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060955": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060940": {
+  "status": "planned",
+  "problem": false
+ },
+ "Москва день в день|50": {
+  "status": "planned",
+  "problem": false
+ },
+ "Воронеж|51": {
+  "status": "planned",
+  "problem": false
+ },
+ "Питер|52": {
   "status": "planned",
   "problem": false
  }
