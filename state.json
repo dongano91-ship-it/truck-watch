@@ -104,35 +104,35 @@
   "problem": true
  },
  "00060938": {
-  "status": "loading",
+  "status": "departed",
   "problem": true
  },
  "00060963": {
-  "status": "loading",
+  "status": "departed",
   "problem": true
  },
  "00060937": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060936": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060956": {
-  "status": "arrived",
+  "status": "departed",
   "problem": false
  },
  "00060957": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060954": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00060945": {
-  "status": "planned",
+  "status": "loading",
   "problem": false
  },
  "00060950": {
