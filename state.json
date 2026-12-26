@@ -36,38 +36,42 @@
   "problem": false
  },
  "00060983": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060966": {
-  "status": "loading",
-  "problem": false
- },
- "00060713": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00060990": {
-  "status": "planned",
+  "status": "loading",
+  "problem": false
+ },
+ "00061043": {
+  "status": "arrived",
   "problem": false
  },
  "00061038": {
   "status": "loading",
   "problem": false
  },
- "00061043": {
-  "status": "planned",
-  "problem": false
- },
  "00061053": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00061050": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00061051": {
+  "status": "arrived",
+  "problem": false
+ },
+ "00061064": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061090": {
   "status": "planned",
   "problem": false
  },
@@ -75,7 +79,135 @@
   "status": "planned",
   "problem": false
  },
+ "00061066": {
+  "status": "planned",
+  "problem": false
+ },
+ "00060713": {
+  "status": "loading",
+  "problem": false
+ },
  "00061031": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061078": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061081": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061046": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061047": {
+  "status": "planned",
+  "problem": true
+ },
+ "00061092": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061052": {
+  "status": "planned",
+  "problem": true
+ },
+ "00061056": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061083": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061068": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061069": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061087": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061067": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061079": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061086": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061074": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061076": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061091": {
+  "status": "planned",
+  "problem": false
+ },
+ "Москва день в день|47": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061070": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061075": {
+  "status": "planned",
+  "problem": false
+ },
+ "Воронеж|50": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061072": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061073": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061071": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061084": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061077": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061085": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061080": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061082": {
+  "status": "planned",
+  "problem": false
+ },
+ "00061089": {
   "status": "planned",
   "problem": false
  }
