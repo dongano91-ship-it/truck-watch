@@ -1,245 +1,29 @@
 {
- "00061031": {
-  "status": "departed",
-  "problem": true
- },
- "00061078": {
-  "status": "departed",
-  "problem": true
- },
- "00061081": {
-  "status": "departed",
-  "problem": true
- },
- "00061046": {
-  "status": "departed",
-  "problem": true
- },
- "00061047": {
-  "status": "departed",
-  "problem": true
- },
- "00061092": {
-  "status": "departed",
-  "problem": true
- },
- "00061052": {
-  "status": "departed",
-  "problem": true
- },
- "00061056": {
-  "status": "departed",
-  "problem": true
- },
- "00061083": {
-  "status": "departed",
-  "problem": true
- },
- "00061068": {
-  "status": "departed",
-  "problem": true
- },
- "00061069": {
-  "status": "departed",
-  "problem": true
- },
- "00061087": {
-  "status": "departed",
-  "problem": true
- },
- "00061067": {
-  "status": "departed",
-  "problem": true
- },
- "00061079": {
-  "status": "departed",
-  "problem": true
- },
- "00061086": {
-  "status": "departed",
-  "problem": true
- },
- "00061074": {
-  "status": "departed",
-  "problem": true
- },
- "00061076": {
-  "status": "departed",
-  "problem": true
- },
- "00061091": {
-  "status": "departed",
-  "problem": true
- },
- "00061070": {
-  "status": "departed",
-  "problem": true
- },
- "00061075": {
-  "status": "departed",
-  "problem": true
- },
- "00061125": {
-  "status": "departed",
-  "problem": true
- },
- "00061072": {
-  "status": "departed",
-  "problem": true
- },
- "00061073": {
-  "status": "departed",
-  "problem": true
- },
- "00061071": {
-  "status": "departed",
-  "problem": true
- },
- "00061084": {
-  "status": "departed",
-  "problem": true
- },
- "00061077": {
-  "status": "departed",
-  "problem": true
- },
- "00061085": {
-  "status": "departed",
-  "problem": true
- },
- "00061080": {
-  "status": "departed",
-  "problem": true
- },
- "00061082": {
-  "status": "departed",
-  "problem": true
- },
- "00061096": {
-  "status": "departed",
-  "problem": true
- },
- "00061089": {
-  "status": "departed",
-  "problem": true
- },
- "00061166": {
-  "status": "departed",
-  "problem": true
- },
- "00061167": {
-  "status": "departed",
-  "problem": false
- },
- "00061168": {
-  "status": "departed",
-  "problem": false
- },
- "00061172": {
-  "status": "departed",
-  "problem": false
- },
- "00061169": {
-  "status": "departed",
-  "problem": false
- },
- "00061176": {
-  "status": "departed",
-  "problem": false
- },
- "00061174": {
-  "status": "departed",
-  "problem": false
- },
- "00061177": {
-  "status": "departed",
-  "problem": false
- },
- "00061178": {
-  "status": "departed",
-  "problem": false
- },
- "00061179": {
-  "status": "departed",
-  "problem": false
- },
- "00061181": {
-  "status": "departed",
-  "problem": false
- },
- "00061191": {
-  "status": "departed",
-  "problem": false
- },
- "00061192": {
-  "status": "departed",
-  "problem": false
- },
- "00061193": {
-  "status": "departed",
-  "problem": false
- },
- "00061186": {
-  "status": "departed",
-  "problem": false
- },
- "00061187": {
-  "status": "loading",
-  "problem": false
- },
- "00061204": {
-  "status": "arrived",
-  "problem": false
- },
- "00061207": {
-  "status": "loading",
-  "problem": false
- },
- "00061208": {
-  "status": "arrived",
-  "problem": false
- },
- "00061209": {
-  "status": "arrived",
-  "problem": false
- },
- "00061195": {
-  "status": "planned",
-  "problem": false
- },
- "00061210": {
-  "status": "arrived",
-  "problem": false
- },
- "00061198": {
-  "status": "arrived",
-  "problem": false
- },
  "00061099": {
-  "status": "planned",
-  "problem": false
+  "status": "arrived",
+  "problem": true
  },
  "00061211": {
-  "status": "planned",
-  "problem": false
+  "status": "arrived",
+  "problem": true
  },
  "00061214": {
-  "status": "planned",
-  "problem": false
+  "status": "arrived",
+  "problem": true
  },
  "00061160": {
   "status": "loading",
   "problem": false
  },
  "00061213": {
-  "status": "planned",
+  "status": "arrived",
   "problem": false
  },
  "00061200": {
   "status": "planned",
   "problem": false
  },
- "Москва день в день|66": {
+ "Москва день в день|10": {
   "status": "planned",
   "problem": false
  },
@@ -250,6 +34,10 @@
  "00061205": {
   "status": "planned",
   "problem": false
+ },
+ "00061195": {
+  "status": "loading",
+  "problem": true
  },
  "00060713": {
   "status": "loading",
