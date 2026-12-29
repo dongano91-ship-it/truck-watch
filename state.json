@@ -1,158 +1,18 @@
 {
- "00061099": {
-  "status": "departed",
-  "problem": true
- },
- "00061211": {
-  "status": "departed",
-  "problem": false
- },
- "00061214": {
-  "status": "departed",
-  "problem": true
- },
- "00061160": {
-  "status": "departed",
-  "problem": true
- },
- "00061213": {
-  "status": "departed",
-  "problem": true
- },
- "00061200": {
-  "status": "departed",
-  "problem": false
- },
- "00061195": {
-  "status": "departed",
-  "problem": true
- },
- "00061266": {
-  "status": "departed",
-  "problem": false
- },
- "00061222": {
-  "status": "departed",
-  "problem": false
- },
- "00061290": {
-  "status": "departed",
-  "problem": false
- },
- "00061202": {
-  "status": "departed",
-  "problem": false
- },
- "00061205": {
-  "status": "departed",
-  "problem": false
- },
- "00060713": {
-  "status": "departed",
-  "problem": true
- },
- "00061268": {
-  "status": "departed",
-  "problem": false
- },
- "00061310": {
-  "status": "departed",
-  "problem": false
- },
- "00061311": {
-  "status": "departed",
-  "problem": true
- },
- "00061312": {
-  "status": "departed",
-  "problem": false
- },
- "00061324": {
-  "status": "departed",
-  "problem": false
- },
- "00061334": {
-  "status": "departed",
-  "problem": false
- },
- "00061329": {
-  "status": "departed",
-  "problem": false
- },
- "00061342": {
-  "status": "departed",
-  "problem": false
- },
- "00061336": {
-  "status": "departed",
-  "problem": false
- },
- "00061343": {
-  "status": "departed",
-  "problem": false
- },
- "00061318": {
-  "status": "departed",
-  "problem": false
- },
- "00061319": {
-  "status": "departed",
-  "problem": false
- },
- "00061320": {
-  "status": "loading",
-  "problem": false
- },
- "00061327": {
-  "status": "arrived",
-  "problem": false
- },
- "00061321": {
-  "status": "loading",
-  "problem": false
- },
- "00061346": {
-  "status": "arrived",
-  "problem": false
- },
- "00061345": {
-  "status": "arrived",
-  "problem": false
- },
- "00061347": {
-  "status": "arrived",
-  "problem": false
- },
- "00061349": {
-  "status": "arrived",
-  "problem": false
- },
- "00061353": {
-  "status": "arrived",
-  "problem": false
- },
- "00061359": {
-  "status": "arrived",
-  "problem": false
- },
- "00061325": {
-  "status": "arrived",
-  "problem": false
- },
  "00061348": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00061352": {
-  "status": "arrived",
-  "problem": true
+  "status": "loading",
+  "problem": false
  },
  "00061351": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  },
  "00061350": {
-  "status": "arrived",
+  "status": "loading",
   "problem": false
  }
 }
