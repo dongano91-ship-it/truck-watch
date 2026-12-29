@@ -1,18 +1,34 @@
 {
  "00061348": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00061352": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00061351": {
-  "status": "loading",
+  "status": "departed",
   "problem": false
  },
  "00061350": {
+  "status": "departed",
+  "problem": false
+ },
+ "00061403": {
+  "status": "departed",
+  "problem": false
+ },
+ "00061410": {
   "status": "loading",
+  "problem": false
+ },
+ "00061402": {
+  "status": "loading",
+  "problem": false
+ },
+ "00061388": {
+  "status": "departed",
   "problem": false
  }
 }
